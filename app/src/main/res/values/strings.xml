@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">Solar Monitor</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_edit">Edit</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_add">Add</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_remove">Remove</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_producing">Producing</string>
+    <string name="label_rated">Rated</string>
+    <string name="section_danger_zone">Danger zone</string>
+
+    <string name="overview_title">Solar Monitor</string>
+    <string name="overview_settings">Settings</string>
+    <string name="overview_add_plant">Add plant</string>
+    <string name="overview_no_plants">No plants yet</string>
+    <string name="overview_no_plants_hint">Add your first plant to start monitoring real-time local production.</string>
+    <plurals name="overview_plant_count">
+        <item quantity="one">1 plant</item>
+        <item quantity="other">%d plants</item>
+    </plurals>
+    <string name="overview_rated_kw">Rated %1$s kW</string>
+    <string name="overview_connect">Connect</string>
+    <string name="overview_connecting">Connecting…</string>
+    <string name="overview_not_connected">Not connected</string>
+    <string name="overview_connect_hint">Join the inverter Wi-Fi to see live production.</string>
+
+    <string name="detail_title_fallback">Plant</string>
+    <string name="detail_edit_plant">Edit plant</string>
+    <string name="detail_realtime_power">Real-time power</string>
+    <string name="detail_waiting_module">Waiting for the module — join the inverter Wi-Fi, then tap Refresh.</string>
+    <string name="detail_scanning_module">Scanning for the module…</string>
+    <string name="detail_no_devices">No devices yet. Add one to see live readings.</string>
+    <string name="detail_remove_device_title">Remove device?</string>
+    <string name="detail_remove_device_message">%1$s will be removed from this plant.</string>
+    <plurals name="detail_device_count">
+        <item quantity="one">1 device</item>
+        <item quantity="other">%d devices</item>
+    </plurals>
+    <string name="detail_live_power">Live power</string>
+    <string name="detail_options">Options</string>
+    <string name="detail_not_found">This plant no longer exists.</string>
+
+    <string name="pedit_new_plant">New plant</string>
+    <string name="pedit_edit_plant">Edit plant</string>
+    <string name="pedit_name">Name</string>
+    <string name="pedit_rated_kw">Rated power (kW)</string>
+    <string name="pedit_rated_power_hint">Optional. Enter a value greater than zero.</string>
+    <string name="pedit_rated_power_error">Enter a valid value greater than zero.</string>
+    <string name="pedit_details">Details</string>
+    <string name="pedit_delete_plant">Delete plant</string>
+    <string name="pedit_delete_plant_title">Delete plant?</string>
+    <string name="pedit_delete_plant_message">This removes the plant and all its devices. This cannot be undone.</string>
+
+    <string name="eedit_new_device">New device</string>
+    <string name="eedit_edit_device">Edit device</string>
+    <string name="eedit_title_fallback">Device</string>
+    <string name="eedit_serial">Serial number</string>
+    <string name="eedit_serial_hint">Use the serial printed on the inverter or module.</string>
+    <string name="eedit_alias">Alias</string>
+    <string name="eedit_model">Model</string>
+    <string name="eedit_delete_device">Delete device</string>
+    <string name="eedit_delete_device_title">Delete device?</string>
+    <string name="eedit_delete_device_message">This removes the device and its local configuration.</string>
+
+    <string name="dcfg_title_fallback">Device</string>
+    <string name="dcfg_not_found">This device no longer exists.</string>
+    <string name="dcfg_live_metrics">Live metrics</string>
+    <string name="dcfg_no_live_data">No live data. Connect the phone to the inverter Wi-Fi and refresh.</string>
+    <string name="dcfg_ac_power">AC power</string>
+    <string name="dcfg_dc_voltage">DC voltage</string>
+    <string name="dcfg_temperature">Temperature</string>
+    <string name="dcfg_ac_voltage">AC voltage</string>
+    <string name="dcfg_frequency">Frequency</string>
+
+    <string name="lc_title">Local device view</string>
+    <string name="lc_guide">Join the EVT1000 Wi-Fi, then scan for the module. Choose Record to file to save raw frames.</string>
+    <string name="lc_scan">Scan for module</string>
+    <string name="lc_scanning">Scanning…</string>
+    <string name="lc_discovered">Discovered module</string>
+    <string name="lc_no_module">No module found yet.</string>
+    <string name="lc_raw_log">Raw frame log</string>
+    <string name="lc_decoded">Decoded live values</string>
+    <string name="lc_record">Record to file</string>
+    <string name="lc_stop_recording">Stop recording</string>
+    <string name="lc_recording_file">Log file\n%1$s</string>
+    <string name="lc_streaming">Streaming…</string>
+    <string name="lc_poll_live">Poll live data</string>
+    <string name="lc_autopoll_start">Auto-poll 5s</string>
+    <string name="lc_autopoll_stop">Stop auto-poll</string>
+    <string name="lc_stop_monitoring">Stop monitoring</string>
+    <string name="lc_copy_log">Copy log</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">Reads live production from the EVT1000 over its local Wi-Fi network.</string>
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="settings_local_view">Local device view</string>
+
+    <string name="settings_version">Version %1$s</string>
+    <string name="panel_number">Panel %1$d</string>
+    <string name="panel_power">Panel %1$d · %2$s</string>
+    <string name="panel_dc">%1$s · %2$s DC</string>
+    <string name="lc_device">ID %1$s · IP %2$s</string>
+    <string name="lc_reply">MAC %1$s\nRaw reply %2$s</string>
+    <string name="lc_live_value">%1$s · DC %2$.2f V · AC %3$.2f W · Total %4$.2f kWh · %5$d°C</string>
+    <string name="lc_decoded_frame">Decoded %1$s</string>
+
+    <string name="monitor_waiting_for_wifi">Join the inverter Wi-Fi to start monitoring.</string>
+    <string name="monitor_scanning">Scanning for module…</string>
+    <string name="monitor_no_module">No module found. Join the inverter Wi-Fi and try again.</string>
+    <string name="monitor_retrying">No module yet. Retrying in %1$ds…</string>
+    <string name="monitor_missing_address">Module IP unknown. Scan again to connect.</string>
+    <string name="monitor_connected">Connected to %1$s</string>
+    <string name="monitor_recording_full">Recording reached 1 MiB.</string>
+    <string name="monitor_write_failed">Recording stopped because the file could not be written.</string>
+    <string name="monitor_recording_failed">Could not create a recording. Check the available storage.</string>
+    <string name="monitor_recording_saved">Recording saved.</string>
+    <string name="monitor_disconnected">Connection lost. Check the inverter Wi-Fi and try again.</string>
+    <string name="monitor_reconnecting">Reconnecting in %1$ds…</string>
+    <string name="monitor_missing_id">Module ID unknown. Scan again before polling.</string>
+    <string name="monitor_polling">Polling %1$s every %2$ds</string>
+    <string name="monitor_stopped">Stopped.</string>
+    <string name="monitor_permission_denied">Local network access is required. Allow Nearby devices, then try again.</string>
+
+    <string name="charts_collecting">Collecting data…</string>
+</resources>

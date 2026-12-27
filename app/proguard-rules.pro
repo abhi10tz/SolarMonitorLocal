@@ -1,0 +1,1 @@
+# Kept empty: this app is fully local and requires no additional shrinking rules.
