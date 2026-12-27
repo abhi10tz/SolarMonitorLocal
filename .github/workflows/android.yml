@@ -20,9 +20,10 @@ jobs:
           cache: gradle
       - name: Install Android SDK packages
         run: |
-          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
           echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
-          sdkmanager "platforms;android-37.2" "build-tools;36.0.0"
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          sdkmanager "platforms;android-37.2" "build-tools;36.0.0" "platform-tools"
       - name: Build and lint both variants and run unit tests
         run: >-
           ./gradlew --no-daemon :app:assembleDebug :app:assembleRelease
@@ -37,10 +38,14 @@ jobs:
       - name: Run instrumentation tests on Android 17
         timeout-minutes: 15
         run: |
+          set -euo pipefail
           image="system-images;android-37.0;google_apis;x86_64"
           sdkmanager "emulator" "$image"
           sudo chown "$USER" /dev/kvm
-          echo no | avdmanager create avd --name test --package "$image" --device pixel_6
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | avdmanager create avd --name test --package "$image" --device pixel_6 --path "$ANDROID_AVD_HOME/test.avd"
+          test -f "$ANDROID_AVD_HOME/test.ini"
           "$ANDROID_HOME/emulator/emulator" -avd test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader &
           trap 'adb emu kill || true' EXIT
           adb wait-for-device
