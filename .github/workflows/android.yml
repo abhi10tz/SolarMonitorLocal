@@ -19,7 +19,10 @@ jobs:
           java-version: '25'
           cache: gradle
       - name: Install Android SDK packages
-        run: sdkmanager "platforms;android-37.2" "build-tools;36.0.0"
+        run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+          sdkmanager "platforms;android-37.2" "build-tools;36.0.0"
       - name: Build and lint both variants and run unit tests
         run: >-
           ./gradlew --no-daemon :app:assembleDebug :app:assembleRelease
